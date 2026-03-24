@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Public API Playground featuring randomly generated jokes, dogs, users, and posts.">
+    <title>Public API Playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Public API Playground</h1>
+            <p>Explore different public APIs in one unified, beautiful interface.</p>
+        </header>
+
+        <div class="cards-grid">
+            <!-- Joke Generator -->
+            <section class="card glass-effect" id="joke-card">
+                <div class="card-header">
+                    <h2>🎭 Joke Generator</h2>
+                </div>
+                <div class="card-content" id="joke-content">
+                    <div class="placeholder-text">Click the button to get a random joke!</div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-get-joke" class="btn btn-primary">Get Joke</button>
+                    <button id="btn-next-joke" class="btn btn-secondary hidden">Next Joke</button>
+                </div>
+            </section>
+
+            <!-- Dog Finder -->
+            <section class="card glass-effect" id="dog-card">
+                <div class="card-header">
+                    <h2>🐶 Dog Finder</h2>
+                </div>
+                <div class="card-content" id="dog-content">
+                     <div class="placeholder-text">Discover a random dog!</div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-get-dog" class="btn btn-primary">Get Dog</button>
+                    <button id="btn-copy-dog-url" class="btn btn-secondary hidden">Copy URL</button>
+                </div>
+            </section>
+
+            <!-- Random User Profile -->
+            <section class="card glass-effect" id="user-card">
+                <div class="card-header">
+                    <h2>👤 Random User Profile</h2>
+                </div>
+                <div class="card-content" id="user-content">
+                    <div class="placeholder-text">Generate a random user profile.</div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-get-user" class="btn btn-primary">Get User</button>
+                </div>
+            </section>
+
+            <!-- JSONPlaceholder API -->
+            <section class="card glass-effect" id="post-card">
+                <div class="card-header">
+                    <h2>📝 Random Post</h2>
+                </div>
+                <div class="card-content" id="post-content">
+                    <div class="placeholder-text">Fetch a post from JSONPlaceholder.</div>
+                </div>
+                <div class="card-footer">
+                    <button id="btn-get-post" class="btn btn-primary">Get Post</button>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
